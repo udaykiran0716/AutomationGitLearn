@@ -19,5 +19,5 @@ jobs:
 
       - name: Run tests
         run: |
-          echo "Running login test"
-          echo "Running signup test"
+          node demo.js
+          node sample.js
